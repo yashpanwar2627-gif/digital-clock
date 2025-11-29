@@ -1,0 +1,34 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark {
+  background: #0d1117;
+  color: #fff;
+}
+
+body.light {
+  background: #ffffff;
+  color: #000000;
+}
+
+.clock {
+  font-size: 4rem;
+  padding: 20px 40px;
+  border: 2px solid currentColor;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+#toggle-btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
